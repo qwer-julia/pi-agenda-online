@@ -1,0 +1,18 @@
+{
+  "name": "pi-nuvem-agenda",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "start": "node src/server.js",
+    "test": "node --test",
+    "coverage": "node --test --experimental-test-coverage --test-coverage-lines=85",
+    "lint": "for f in src/*.js test/*.js; do node --check \"$f\" || exit 1; done"
+  },
+  "dependencies": {
+    "pg": "^8.23.1"
+  }
+}
